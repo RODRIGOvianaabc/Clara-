@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clara</title>
+
+    <style>
+        body {
+            background-color: darkviolet;
+        }
+        .painel{
+            margin: auto;
+            background-color: white;
+            width: 500px;
+            height: 600px;
+            border-radius: 20px;
+            text-align: center;
+            padding-top: 50px;
+            font-family: cursive;
+        }
+        #sim{
+             height: 40px;
+             width: 60px;
+             background-color: red;
+             border: 2px solid white;
+             border-radius: 10px;
+             color: white;
+             margin-left: -80px;
+        
+        }
+        #nao{
+            position: absolute;
+            height: 40px;
+            width: 60px;
+            background-color: red;
+            border: 2px solid white;
+            border-radius: 10px;
+            color: white;
+            margin-left: 10px;
+             
+
+        }
+        
+        </style>
+</head>
+<body>
+    <div class="painel">
+        <h1> Eu te amo, Clara</h1>
+        <h5>Clara, eu te amo muito mais doq vc imagina!
+            Me desculpa por n estar falando muito cntg, é q n estou tendo muito tempo nem nd do tipo.
+            Eu te amo muito, meu bem!💜</h5>
+            <img src="https://i.pinimg.com/originals/84/a4/ba/84a4ba2ce0a2f09248396c899f2102e3.gif" alt="">
+
+            <h2>Vc tbm me ama?</h2>
+    <button id="sim" onclick="Yaaayy()"> Sim! </button>
+    <button onmouseover="fuja()" id="nao"> Nào! </button>
+
+    
+    </div>
+
+
+
+    <script>
+        function fuja(){
+            var botaonao = document.getElementById("nao")
+            var largurajanela = window.innerWidth;
+            var alturajanela = window.innerHeight;
+
+            var maxX = largurajanela - botaonao.offsetWidth;
+            var maxY = alturajanela - botaonao.offsetHeight;
+
+            var aleatorioX = Math.floor(Math.random() * maxX);
+            var aleatorioY = Math.floor(Math.random() * maxY);
+
+            botaonao.style.left = aleatorioX + "px";
+            botaonao.style.top = aleatorioY + "px";
+
+
+        }
+        function Yaaayy(){
+            alert("Yaaayy Eu te amo MUUUUUUUUUUUUUUUUITO, MEU AMOR!!!")
+        }
+
+    </script>
+
+
+</body>
+</html>
